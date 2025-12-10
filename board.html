@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시판 - 서비스 개선 의견</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="landing-container">
+        <header class="hero-section">
+            <h1>현재 접수된<br>주요 건의사항</h1>
+        </header>
+
+        <div class="input-container">
+            <div class="input-row">
+                <input type="text" id="author-input" placeholder="이름" maxlength="10">
+                <input type="text" id="suggestion-input" placeholder="건의사항을 입력해주세요...">
+            </div>
+            <button id="save-btn" class="btn primary-btn full-width-btn">등록하기</button>
+        </div>
+
+        <ul class="board-list" id="board-list">
+            </ul>
+
+        <div class="button-group" style="margin-top: 30px;">
+            <button id="back-btn" class="btn secondary-btn" style="width: 100%;">
+                메인으로 돌아가기
+            </button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
